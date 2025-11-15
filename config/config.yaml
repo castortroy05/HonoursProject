@@ -1,0 +1,70 @@
+# Instagram Automation Configuration
+
+# Your niche/focus area
+niche:
+  keywords:
+    - "fitness"
+    - "wellness"
+    - "health"
+  target_audience: "health-conscious millennials"
+  description: "Fitness and wellness content for busy professionals"
+
+# Posting schedule
+posting:
+  frequency_per_day: 2
+  optimal_times:
+    - "09:00"  # Morning commute
+    - "19:00"  # Evening leisure
+  timezone: "America/New_York"
+  days_of_week:
+    - "monday"
+    - "tuesday"
+    - "wednesday"
+    - "thursday"
+    - "friday"
+    - "saturday"
+    - "sunday"
+
+# Content generation settings
+content:
+  image:
+    style: "modern, minimalist, professional photography"
+    size: "1080x1080"  # Instagram square format
+    quality: "high"
+
+  caption:
+    tone: "motivational, friendly, informative"
+    max_length: 2200  # Instagram caption limit
+    include_hashtags: true
+    max_hashtags: 15
+    include_cta: true  # Call to action
+
+  diversity:
+    min_time_between_similar_posts: 168  # hours (1 week)
+    topic_rotation: true
+
+# Trend detection
+trends:
+  sources:
+    - "twitter"
+    - "instagram_explore"
+  relevance_threshold: 0.6  # 0-1 score, how relevant to niche
+  recency_hours: 24  # Only consider trends from last 24 hours
+  min_volume: 1000  # Minimum mentions/posts
+
+# Safety and rate limiting
+safety:
+  max_posts_per_day: 3
+  max_api_calls_per_hour: 60
+  duplicate_check: true
+  manual_approval: false  # Set to true for testing
+
+# Analytics
+analytics:
+  track_metrics:
+    - "likes"
+    - "comments"
+    - "reach"
+    - "saves"
+  learning_window_days: 30  # Analyze last 30 days
+  min_posts_for_insights: 10
